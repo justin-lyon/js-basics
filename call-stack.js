@@ -1,15 +1,19 @@
-console.log('Start');
+const main = () => {
+  console.log('Start');
 
-setTimeout(() => {
-  console.log('Timeout');
-}, 0);
+  setTimeout(() => {
+    console.log('Timeout');
+  }, 0);
 
-Promise.resolve()
-  .then(() => {
-    console.log('Promise');
-  });
+  Promise.resolve()
+    .then(() => {
+      console.log('Promise');
+    });
 
-console.log('End');
+  console.log('End');
+};
+
+document.querySelector('button').addEventListener('click', main);
 
 // Start
 // End
